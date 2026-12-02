@@ -4,6 +4,7 @@
 // randomness, no network — the same bytes on every run.
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Voice: the GPS itself confessing — flat, passive-aggressive, abandoning the driver.
 const LINE =
   "I have been lying to you for the last three miles. There is no road here. There never was. Good luck.";
 
